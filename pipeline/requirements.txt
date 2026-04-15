@@ -1,0 +1,17 @@
+torch
+torchvision
+torchaudio
+transnetv2-pytorch
+faster-whisper
+transformers
+librosa
+opencv-python
+ffmpeg-python
+gradio
+groq
+deepface
+numpy
+scipy
+scikit-learn
+pillow
+yt-dlp

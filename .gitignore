@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Project-specific outputs
+output/
+test_videos/yt_download.mp4
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Large media files (optional, but recommended for git)
+*.mp4
+*.wav
+*.m4a
+!README.md
